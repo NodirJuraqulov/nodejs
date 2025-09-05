@@ -33,7 +33,7 @@ const server = http.createServer((request, response) => {
     
     console.log(request.url);
 
-    response.write('<h1>Hello World!</h1>')
+    response.write('Hello world!')
     response.end()
 })
 
